@@ -1,0 +1,43 @@
+﻿@model List<DouglasPortfolio.Models.Project>
+@{
+    ViewData["Tittle"] = "My Projects";
+}
+
+<section class="featured-projects">
+
+    <h1>My Projects</h1>
+
+    <p>Here are some of the software projects i have worked on.</p>
+
+    <div class="project-container">
+
+        @foreach (var project in Model)
+        {
+            <div class="project-card">
+
+                <h3>@project.Name</h3>
+
+                <p>@project.Description</p>
+
+                <span>@project.Technology</span>
+
+                @if (project.Name == "Financial Advisor")
+                {
+                    <a href="https://github.com/Douglas021209/FinancialAdvisor"
+                       target="_blank"
+                       class="btn-primary">
+                        View Source Code
+                    </a>
+                }
+                else if (project.Name == "Campus Connect")
+                {
+                    <a href="https://github.com/dimphomphahlele/campusconnect"
+                       target="_blank"
+                       class="btn-primary">
+                        View Source Code
+                    </a>
+                }
+            </div>
+        }
+    </div>
+</section>

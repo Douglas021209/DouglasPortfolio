@@ -1,0 +1,13 @@
+# Visual Studio build files
+.vs/
+bin/
+obj/
+
+# Publishing credentials
+*.publishSettings
+*.pubxml.user
+Properties/PublishProfiles/
+
+# User-specific files
+*.user
+*.suo
